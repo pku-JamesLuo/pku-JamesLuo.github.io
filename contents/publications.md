@@ -6,7 +6,7 @@ Conference Papers
 
 Journal Articles
 ======
-- <strong>Jinyi Luo*</strong>, Zejia Fan, Wenhan Yang,  and Jiaying Liu."DiffSSR+: Optimized Progressive Diffusion with Stereo-Consistent Sampling for Stereo Super-Resolution", Accepted by <strong>IEEE Transactions on Multimedia (TMM)</strong>.
+- <strong>Jinyi Luo</strong>, Zejia Fan, Wenhan Yang,  and Jiaying Liu."DiffSSR+: Optimized Progressive Diffusion with Stereo-Consistent Sampling for Stereo Super-Resolution", Accepted by <strong>IEEE Transactions on Multimedia (TMM)</strong>.
 
 
 <br>
