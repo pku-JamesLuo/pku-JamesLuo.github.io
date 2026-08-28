@@ -3,7 +3,7 @@
 <!-- [![PKU-JamesLuo](https://img.shields.io/badge/senli1073-github-blue?logo=github)](https://github.com/pku-JamesLuo) -->
 About Me
 ======
-I am Jinyi Luo, a first-year Ph.D. student at the School of Computer Science, [Peking University](https://www.pku.edu.cn/). I received my Bachelor's degree in Artifitial Intelligence at [Yuanpei College](https://yuanpei.pku.edu.cn/en/), [Peking University](https://www.pku.edu.cn/) in 2026. 
+I am Jinyi Luo, a first-year Ph.D. student at the [School of Computer Science](https://cs.pku.edu.cn/), [Peking University](https://www.pku.edu.cn/). I received my Bachelor's degree in Artifitial Intelligence at [Yuanpei College](https://yuanpei.pku.edu.cn/en/), [Peking University](https://www.pku.edu.cn/) in 2026. 
 
 I am currently pursuing my Ph.D. at the Wangxuan Institute of Computer Technology ([WICT](https://www.icst.pku.edu.cn/)), Peking University, as a member of the Spatial and Temporal Restoration, Understanding and Compression Team ([STRUCT](http://www.icst.pku.edu.cn/struct/)), under the supervision of [Prof. Jiaying Liu](http://39.96.165.147/people/liujiaying.html).
 
