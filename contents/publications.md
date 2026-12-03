@@ -1,6 +1,6 @@
 Conference Papers
 ======
--<strong>Jinyi Luo</strong>, Minghao Liu, Yifan Li, Yu Cao, and Jiaying Liu. "Adaptive Context Matters: Understanding and Optimizing Multi-Modal Priors for Image Super-Resolution", Accepted by <strong>AAAI Conference on Artificial Intelligence (AAAI)</strong>, 2027.
+- <strong>Jinyi Luo</strong>, Minghao Liu, Yifan Li, Yu Cao, and Jiaying Liu. "Adaptive Context Matters: Understanding and Optimizing Multi-Modal Priors for Image Super-Resolution", Accepted by <strong>AAAI Conference on Artificial Intelligence (AAAI)</strong>, 2027.
 
 - Zejia Fan*, <strong>Jinyi Luo*</strong>, Wenhan Yang, Zongming Guo, and Jiaying Liu."Progressive Interactive Diffusion Model for Real-World Stereo Super-Resolution", Proc. of <strong>IEEE International Conference on Multimedia & Expo (ICME)</strong>, 2025.  [[Paper]](http://39.96.165.147/Pub%20Files/2025/fzj_ICME25.pdf)
 
